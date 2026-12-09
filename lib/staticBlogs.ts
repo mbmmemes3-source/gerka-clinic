@@ -320,5 +320,181 @@ export const staticBlogs: StaticBlog[] = [
         This article provides general information and does not replace a personal medical consultation.
       </p>
     `
+  },
+  {
+    id: "static-polynucleotides-profhilo-sunekos",
+    title: "Polynucleotides vs. Profhilo vs. Sunekos: The Complete Guide to Regenerative Skin Boosters",
+    slug: "polynucleotides-vs-profhilo-vs-sunekos-skin-boosters-dublin",
+    category: "Facial Aesthetics",
+    excerpt: "Comparing Polynucleotides, Profhilo®, and Sunekos® in Dublin? Discover how each regenerative skin booster works, pricing, ideal treatment areas, and which option delivers the most natural glow.",
+    image: "/blog-skin-boosters.jpg",
+    published: true,
+    featured: true,
+    createdAt: new Date("2026-12-09T11:30:00Z"),
+    updatedAt: new Date("2026-12-09T11:30:00Z"),
+    content: `
+      <p class="lead text-xl text-zinc-800 font-normal mb-8">
+        Aesthetic medicine in Ireland is shifting away from heavy volume and toward <strong>regenerative aesthetics</strong>—treatments that restore hydration, elasticity, and cellular vitality without changing your natural facial structure. At Gerka Clinic in Dublin, three of our most requested injectable skin boosters are <strong>Polynucleotides</strong>, <strong>Profhilo®</strong>, and <strong>Sunekos®</strong>. Here is how they differ and how to know which protocol is right for your skin.
+      </p>
+
+      <h2 class="text-2xl font-light text-zinc-900 mt-10 mb-4 tracking-tight">1. Polynucleotides: Cellular Repair &amp; Under-Eye Rejuvenation</h2>
+      <p>
+        <a href="/face/polynucleotides">Polynucleotides</a> are highly purified, biocompatible DNA fractions that act as biological messengers. Rather than simply hydrating or adding volume, they stimulate fibroblast activity—encouraging your skin to repair tissue, calm inflammation, and produce fresh collagen and elastin from within.
+      </p>
+      <ul class="list-disc pl-6 space-y-2 my-4 text-zinc-700">
+        <li><strong>Best for:</strong> Delicate under-eye dark circles, fine lines, fragile or crepey skin, and overall facial radiance.</li>
+        <li><strong>Session time:</strong> 20–30 minutes with minimal downtime.</li>
+        <li><strong>Pricing at Gerka Clinic:</strong> €220 per session (Eyes or Face).</li>
+      </ul>
+
+      <h2 class="text-2xl font-light text-zinc-900 mt-10 mb-4 tracking-tight">2. Profhilo®: Deep Bio-Remodelling &amp; Skin Firming</h2>
+      <p>
+        <a href="/face/profhilo">Profhilo®</a> contains one of the highest concentrations of stabilised hyaluronic acid available in aesthetic medicine. Unlike dermal fillers, it spreads evenly beneath the dermis to deliver intense hydration and trigger <strong>bio-remodelling</strong> of collagen and elastin—improving firmness and glow without altering facial contours.
+      </p>
+      <ul class="list-disc pl-6 space-y-2 my-4 text-zinc-700">
+        <li><strong>Best for:</strong> Overall skin laxity, dullness, dehydration, fine lines on the face, neck, and hands.</li>
+        <li><strong>Protocol &amp; duration:</strong> Typically 2 sessions spaced 4 weeks apart; 15–20 minutes per appointment.</li>
+        <li><strong>Pricing at Gerka Clinic:</strong> €320 per session (Face, Neck, or Hands).</li>
+      </ul>
+
+      <h2 class="text-2xl font-light text-zinc-900 mt-10 mb-4 tracking-tight">3. Sunekos®: Extracellular Matrix (ECM) &amp; Amino Acid Hydration</h2>
+      <p>
+        <a href="/face/sunekos">Sunekos®</a> combines non-crosslinked hyaluronic acid with a patented blend of essential amino acids. This targeted formula nourishes the <strong>Extracellular Matrix (ECM)</strong>, making it ideal for restoring elasticity, smoothing fine crepey lines, and brightening tired-looking skin without adding bulk.
+      </p>
+      <ul class="list-disc pl-6 space-y-2 my-4 text-zinc-700">
+        <li><strong>Best for:</strong> Crepey under-eye skin, fine lines around the eyes and mouth, loss of firmness, and dull complexion.</li>
+        <li><strong>Protocol &amp; duration:</strong> Typically 3–4 sessions spaced 7–10 days apart; 20–30 minutes per session.</li>
+        <li><strong>Pricing at Gerka Clinic:</strong> €280 per single session, or €740 for a package of 3.</li>
+      </ul>
+
+      <h2 class="text-2xl font-light text-zinc-900 mt-10 mb-4 tracking-tight">Polynucleotides vs. Profhilo® vs. Sunekos® at a Glance</h2>
+      <div class="overflow-x-auto my-6">
+        <table class="w-full border-collapse border border-zinc-200 text-sm md:text-base">
+          <thead>
+            <tr class="bg-zinc-100 text-zinc-900 text-left">
+              <th class="p-3 border border-zinc-200 font-semibold">Feature</th>
+              <th class="p-3 border border-zinc-200 font-semibold">Polynucleotides</th>
+              <th class="p-3 border border-zinc-200 font-semibold">Profhilo®</th>
+              <th class="p-3 border border-zinc-200 font-semibold">Sunekos®</th>
+            </tr>
+          </thead>
+          <tbody class="text-zinc-700">
+            <tr class="bg-white">
+              <td class="p-3 border border-zinc-200 font-medium text-zinc-900">Key Active</td>
+              <td class="p-3 border border-zinc-200">Purified DNA fractions</td>
+              <td class="p-3 border border-zinc-200">High-concentration Hyaluronic Acid</td>
+              <td class="p-3 border border-zinc-200">Hyaluronic Acid + Amino Acids</td>
+            </tr>
+            <tr class="bg-[#FAF9F6]">
+              <td class="p-3 border border-zinc-200 font-medium text-zinc-900">Primary Action</td>
+              <td class="p-3 border border-zinc-200">Cellular tissue repair &amp; fibroblast stimulation</td>
+              <td class="p-3 border border-zinc-200">Deep hydration &amp; skin bio-remodelling</td>
+              <td class="p-3 border border-zinc-200">Extracellular Matrix (ECM) regeneration</td>
+            </tr>
+            <tr class="bg-white">
+              <td class="p-3 border border-zinc-200 font-medium text-zinc-900">Standout Area</td>
+              <td class="p-3 border border-zinc-200">Under-eyes (dark circles) &amp; full face</td>
+              <td class="p-3 border border-zinc-200">Full face, neck &amp; hands</td>
+              <td class="p-3 border border-zinc-200">Under-eyes, fine lines &amp; crepey skin</td>
+            </tr>
+            <tr class="bg-[#FAF9F6]">
+              <td class="p-3 border border-zinc-200 font-medium text-zinc-900">Session Time</td>
+              <td class="p-3 border border-zinc-200">20–30 min</td>
+              <td class="p-3 border border-zinc-200">15–20 min</td>
+              <td class="p-3 border border-zinc-200">20–30 min</td>
+            </tr>
+            <tr class="bg-white">
+              <td class="p-3 border border-zinc-200 font-medium text-zinc-900">Clinic Pricing</td>
+              <td class="p-3 border border-zinc-200">€220 / session</td>
+              <td class="p-3 border border-zinc-200">€320 / session</td>
+              <td class="p-3 border border-zinc-200">€280 / session (€740 for 3)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 class="text-2xl font-light text-zinc-900 mt-10 mb-4 tracking-tight">Which Skin Booster Should You Choose?</h2>
+      <ul class="list-disc pl-6 space-y-2 my-4 text-zinc-700">
+        <li><strong>Choose Polynucleotides</strong> if your main concern is tired under-eyes, dark circles, inflammation, or fragile skin needing cellular repair.</li>
+        <li><strong>Choose Profhilo®</strong> if your skin feels dehydrated, slack, or dull across the cheeks, jawline, neck, or hands and you want firmer, dewy bounce.</li>
+        <li><strong>Choose Sunekos®</strong> if you want to soften fine crepey lines around the eyes or mouth while restoring natural luminosity without puffiness.</li>
+      </ul>
+      <p>
+        We also offer <a href="/face/skinvive">Skinvive™</a> micro-droplet hydration and bespoke <a href="/skin-boosters-dublin">skin booster packages</a> in Dublin, which can be safely combined with medical facials or radiofrequency tightening depending on your skin goals.
+      </p>
+
+      <h2 class="text-2xl font-light text-zinc-900 mt-10 mb-4 tracking-tight">Frequently Asked Questions</h2>
+      <div class="space-y-4 my-6">
+        <div class="p-5 rounded-2xl bg-[#FAF9F6] border border-zinc-100">
+          <h4 class="font-medium text-zinc-900 mb-1">Will skin boosters change my facial shape or make me look "overfilled"?</h4>
+          <p class="text-zinc-600 text-sm">
+            No. Unlike cross-linked dermal fillers, Polynucleotides, Profhilo®, and Sunekos® do not add artificial volume or alter your facial proportions. They work within your own tissue to improve skin quality, elasticity, and hydration naturally.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-[#FAF9F6] border border-zinc-100">
+          <h4 class="font-medium text-zinc-900 mb-1">How much downtime is involved?</h4>
+          <p class="text-zinc-600 text-sm">
+            Downtime is minimal. You may notice small injection bumps or mild redness for a few hours (or up to 24 hours around delicate eye tissue), after which skin settles smoothly.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-[#FAF9F6] border border-zinc-100">
+          <h4 class="font-medium text-zinc-900 mb-1">When will I see results?</h4>
+          <p class="text-zinc-600 text-sm">
+            Hydration and brightness often appear within 1–2 weeks, while deeper collagen and elastin regeneration continues progressively over 4–8 weeks following your course.
+          </p>
+        </div>
+      </div>
+
+      <div class="my-10 p-8 rounded-3xl bg-[#FAF9F6] border border-zinc-200">
+        <h3 class="text-xl font-light text-zinc-900 mb-2">Book a Skin Booster Consultation in Dublin</h3>
+        <p class="text-zinc-600 text-sm leading-relaxed mb-6">
+          Unsure which regenerative skin booster suits your skin best? Book a medical skin assessment at Gerka Clinic, 1 Priory Office Park, Stillorgan Road, Dublin (A94 NH31), open Monday to Saturday by appointment.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-zinc-700 mb-6 font-light">
+          <div><strong>Phone:</strong> <a href="tel:0878888087" class="hover:underline">087 888 8087</a></div>
+          <div><strong>WhatsApp:</strong> <a href="https://wa.me/353899448000" class="hover:underline">089 944 8000</a></div>
+          <div><strong>Email:</strong> <a href="mailto:info@gerkaclinic.com" class="hover:underline">info@gerkaclinic.com</a></div>
+          <div><strong>Website:</strong> <a href="https://www.gerkaclinic.com" class="hover:underline">www.gerkaclinic.com</a></div>
+        </div>
+
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a 
+            href="/skin-boosters-dublin" 
+            class="btn-cta inline-block px-7 py-3.5 rounded-full bg-zinc-900 text-white text-xs font-bold uppercase tracking-widest hover:bg-zinc-800 transition-all shadow-md"
+            style="color: #ffffff !important; text-decoration: none !important;"
+          >
+            Explore Skin Boosters →
+          </a>
+          <a 
+            href="/face/polynucleotides" 
+            class="inline-block px-5 py-3.5 rounded-full border border-zinc-300 bg-white text-zinc-900 text-xs font-bold uppercase tracking-widest hover:bg-zinc-50 transition-all"
+            style="text-decoration: none !important;"
+          >
+            Polynucleotides
+          </a>
+          <a 
+            href="/face/profhilo" 
+            class="inline-block px-5 py-3.5 rounded-full border border-zinc-300 bg-white text-zinc-900 text-xs font-bold uppercase tracking-widest hover:bg-zinc-50 transition-all"
+            style="text-decoration: none !important;"
+          >
+            Profhilo®
+          </a>
+          <a 
+            href="/face/sunekos" 
+            class="inline-block px-5 py-3.5 rounded-full border border-zinc-300 bg-white text-zinc-900 text-xs font-bold uppercase tracking-widest hover:bg-zinc-50 transition-all"
+            style="text-decoration: none !important;"
+          >
+            Sunekos®
+          </a>
+        </div>
+      </div>
+
+      <p class="text-xs text-zinc-400 italic">
+        This article provides general educational information and does not replace a personal medical consultation.
+      </p>
+    `
   }
 ];
